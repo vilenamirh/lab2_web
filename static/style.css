@@ -1,0 +1,159 @@
+/* общее*/
+html,
+body {
+    margin: 0;
+    font-family: "Poppins", Arial, sans-serif;
+    color: #333;
+    background-color: #fffdf5;
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+h1,
+h2,
+h3 {
+    margin: 0;
+}
+
+/* шапка */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background:   #fff5cc;
+    padding: 15px 40px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    gap: 20px;
+}
+
+
+.logo {
+    font-weight: 700;
+    font-size: 20px;
+    color: #222;
+    letter-spacing: 1px;
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    flex-grow: 1;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav a:hover {
+    color: #6B5917;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icons form {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
+}
+
+.icons input {
+    border: none;
+    padding: 6px 10px;
+    outline: none;
+}
+
+.icons button {
+    border: none;
+    background: #ffdb4d;
+    cursor: pointer;
+    padding: 6px 10px;
+    transition: background 0.2s;
+}
+
+.icons button:hover {
+    background: #ffd633;
+}
+
+/* рекламные кампании */
+.banner {
+    background: linear-gradient(135deg, #ffe680, #fff5cc);
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.banner-text h1 {
+    font-size: 32px;
+    color: #444;
+}
+
+/* популярные карточки ароматов */
+.popular {
+    padding: 50px 80px;
+    text-align: center;
+}
+
+.popular h2 {
+    margin-bottom: 30px;
+    color: #222;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.card-img {
+    background: #ffecb3;
+    border-radius: 15px;
+    height: 120px;
+    margin-bottom: 15px;
+}
+
+/* подвал */
+.footer {
+    background: #ffeb99;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px 0;
+    /* чуть больше для красивой высоты */
+    font-weight: 600;
+    color: #333;
+    width: 100%;
+    /* обязательно на всю ширину */
+}

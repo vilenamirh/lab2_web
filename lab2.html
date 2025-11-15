@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная страница</title>
+    <link rel="stylesheet" href="static/style.css">
+    <script src="static/script.js"></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">logo</div>
+
+        <nav class="nav">
+            <a href="#" onclick="showSection('библиотека ароматов'); return false;">библиотека ароматов</a>
+            <a href="#" onclick="showSection('каталог'); return false;">каталог</a>
+            <a href="#" onclick="showSection('блог Fragrantica'); return false;">блог Fragrantica</a>
+        </nav>
+
+        <div class="icons">
+            <form onsubmit="alert('Функция поиска недоступна!'); return false;">
+                <input type="text" placeholder="Поиск..." name="search">
+                <button type="submit">🔍</button>
+            </form>
+            <span>🛒</span>
+            <span>❤️</span>
+            <span>👤</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="banner">
+            <div class="banner-text">
+                <h1>рекламные кампании</h1>
+            </div>
+
+        </section>
+        <section class="popular">
+            <h2>популярные ароматы</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <div class="card-img"></div>
+                    <h3>jasmine bloom</h3>
+                </div>
+
+                <div class="card">
+                    <div class="card-img"></div>
+                    <h3>amber sunset</h3>
+                </div>
+
+                <div class="card">
+                    <div class="card-img"></div>
+                    <h3>ocean mist</h3>
+                </div>
+
+                <div class="card">
+                    <div class="card-img"></div>
+                    <h3>velvet rose</h3>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div>name</div>
+        <div>вакансии</div>
+        <div>контакты</div>
+    </footer>
+
+</body>
+
+</html>
