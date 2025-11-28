@@ -1,159 +1,267 @@
-/* общее*/
-html,
+/* изменение шрифта и цвета текста */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
+
 body {
-    margin: 0;
-    font-family: "Poppins", Arial, sans-serif;
-    color: #333;
-    background-color: #fffdf5;
-    height: 100%;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
+    font-family: 'Montserrat', sans-serif;
+    color: rgb(12, 12, 99);
+    padding-top: 100px;
+    /* Уменьшил отступ сверху */
+    padding-left: 5%;
+    padding-right: 5%;
+    margin: 0 auto;
+    max-width: 1200px;
 }
 
-main {
-    flex: 1;
-}
-
-h1,
-h2,
-h3 {
-    margin: 0;
-}
-
-/* шапка */
-.header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    background:   #fff5cc;
-    padding: 15px 40px;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-    gap: 20px;
-}
-
-
+/* оформление всех веб-страницы, в соответствии с предыдущей работой */
 .logo {
+    width: 80px;
+    height: auto;
+    object-fit: contain;
+}
+
+h1 {
+    margin: 10px 0 15px 0;
+    font-size: 2.2em;
     font-weight: 700;
-    font-size: 20px;
-    color: #222;
-    letter-spacing: 1px;
-}
-
-.nav {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 60px;
-    flex-grow: 1;
-}
-
-.nav a {
-    text-decoration: none;
-    color: #333;
-    font-weight: 500;
-    transition: color 0.2s;
-}
-
-.nav a:hover {
-    color: #6B5917;
-}
-
-.icons {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
-.icons form {
-    display: flex;
-    align-items: center;
-    background: #fff;
-    border-radius: 20px;
-    overflow: hidden;
-    box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
-}
-
-.icons input {
-    border: none;
-    padding: 6px 10px;
-    outline: none;
-}
-
-.icons button {
-    border: none;
-    background: #ffdb4d;
-    cursor: pointer;
-    padding: 6px 10px;
-    transition: background 0.2s;
-}
-
-.icons button:hover {
-    background: #ffd633;
-}
-
-/* рекламные кампании */
-.banner {
-    background: linear-gradient(135deg, #ffe680, #fff5cc);
-    height: 150px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
     text-align: center;
 }
 
-.banner-text h1 {
-    font-size: 32px;
-    color: #444;
+h2 {
+    margin: 80px 0 15px 0;
+    font-size: 1.5em;
+    font-weight: 700;
+    text-align: left;
 }
 
-/* популярные карточки ароматов */
-.popular {
-    padding: 50px 80px;
-    text-align: center;
+h3 {
+    margin: 80px 0 15px 0;
+    font-size: 1.1em;
+    font-weight: 700;
+    text-align: left;
 }
 
-.popular h2 {
-    margin-bottom: 30px;
-    color: #222;
-}
-
-.card-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 25px;
-}
-
-.card {
-    background: #fff;
-    border-radius: 20px;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
-    padding: 20px;
-    transition: transform 0.2s, box-shadow 0.2s;
-}
-
-.card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
-}
-
-.card-img {
-    background: #ffecb3;
-    border-radius: 15px;
-    height: 120px;
-    margin-bottom: 15px;
-}
-
-/* подвал */
-.footer {
-    background: #ffeb99;
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    padding: 40px 0;
-    /* чуть больше для красивой высоты */
-    font-weight: 600;
-    color: #333;
+/* заголовок через bootstrap */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
     width: 100%;
-    /* обязательно на всю ширину */
+    z-index: 1030;
+    font-family: 'Montserrat', sans-serif;
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 139, 0.1);
+    padding: 10px 0;
+    padding: 15px 0;
+    margin-bottom: 40px;
 }
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    font-weight: 700;
+    color: rgb(12, 12, 99) !important;
+    font-size: 1.2rem;
+    margin-right: 2rem;
+}
+
+.navbar-brand img {
+    margin-right: 15px;
+}
+
+.nav-link {
+    color: rgb(12, 12, 99) !important;
+    font-weight: 500;
+    padding: 10px 15px !important;
+    transition: all 0.3s;
+    border-radius: 4px;
+    margin: 0 5px;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+    color: rgb(71, 87, 190) !important;
+    background-color: rgba(0, 0, 255, 0.05) !important;
+}
+
+.nav-link.active {
+    font-weight: 600;
+    background-color: rgba(0, 0, 255, 0.1) !important;
+}
+
+.dropdown-menu {
+    border: none;
+    box-shadow: 0 5px 15px rgba(0, 0, 139, 0.15);
+    background-color: rgba(0, 0, 255, 0.05);
+    border-radius: 8px;
+    padding: 10px 0;
+    margin-top: 8px;
+}
+
+.dropdown-item {
+    color: rgb(12, 12, 99) !important;
+    padding: 8px 20px !important;
+    font-weight: 400;
+    transition: all 0.2s;
+}
+
+.dropdown-item:hover {
+    background-color: rgba(0, 0, 255, 0.1) !important;
+    color: rgb(71, 87, 190) !important;
+}
+
+/* основная часть */
+#about-us {
+    padding: 40px 0;
+    display: flex;
+    justify-content: center;
+}
+
+#about-us article {
+    width: 100%;
+    max-width: 800px;
+}
+
+.banner-title {
+    font-size: 31px;
+    line-height: 38px;
+    margin-bottom: 30px;
+    font-weight: bold;
+    text-align: center;
+    color: rgb(12, 12, 99);
+    width: 100%;
+}
+
+/* под-баннер */
+.under-banner {
+    margin-bottom: 25px;
+    text-align: left;
+    line-height: 1.6;
+    width: 100%;
+}
+
+/* кнопки */
+.btn-custom {
+    background-color: rgba(255, 255, 255, 0.95);
+    color: rgb(12, 12, 99);
+    ;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 12px 20px;
+    font-size: 1.1rem;
+    display: inline-flex;
+    align-items: center;
+    border: none;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    padding: 16px 24px;
+    font-size: 1.25rem;
+}
+
+.btn-custom:focus,
+.btn-custom:active {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.btn-custom img {
+    margin-right: 10px;
+    width: 24px;
+    height: 24px;
+}
+
+.btn-custom:hover {
+    background-color: #f0f0f0;
+    color: rgb(71, 87, 190);
+}
+
+/* карточки */
+.card {
+    margin: 40px 0 15px 0;
+}
+
+/* подвал страницы*/
+footer {
+    margin: 80px 0 15px 0;
+    background-color: rgba(255, 255, 255, 0.95);
+    color: #333;
+    padding: 40px 20px;
+    font-size: 14px;
+    line-height: 1.6;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: auto;
+}
+
+footer h3 {
+    margin-top: 0;
+    font-size: 16px;
+    color: #222;
+}
+footer .footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+footer section {
+    flex: 1 1 200px;
+}
+
+footer menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer menu li {
+    margin-bottom: 8px;
+}
+
+footer menu li a {
+    text-decoration: none;
+    color: #555;
+    transition: color 0.3s ease;
+}
+
+footer menu li a:hover {
+    color: #007BFF;
+}
+
+footer address {
+    font-style: normal;
+    color: #777;
+    margin-top: 20px;
+    display: block;
+}
+
+footer p {
+    margin: 0;
+    color: #666;
+}
+
+
+/*выделеение раздела документа*/
+.highlighted-section {
+    background-color: #e3f2fd;  /* Голубой цвет */
+    transition: background-color 0.3s ease;
+}
+
+/*выделение столбца тенью*/
+table.table th, table.table td {
+  border: 1px solid #dee2e6; 
+}
+
+.highlight {
+  background-color: #d9dadf !important;
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.25);
+  transition: 0.2s;
+}
+
+
+
+
+
